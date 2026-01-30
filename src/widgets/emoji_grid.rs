@@ -26,6 +26,7 @@ impl EmojiGrid {
             .margin_start(8)
             .margin_end(8)
             .margin_bottom(8)
+            .valign(gtk4::Align::Start) // Don't expand vertically
             .build();
 
         let scroll = ScrolledWindow::builder()
@@ -53,6 +54,8 @@ impl EmojiGrid {
                 .tooltip_text(emoji.name())
                 .width_request(36)
                 .height_request(36)
+                .valign(gtk4::Align::Center)
+                .halign(gtk4::Align::Center)
                 .build();
             btn.add_css_class("flat");
             btn.add_css_class("emoji-button");

@@ -22,7 +22,7 @@ impl Category {
     fn all() -> &'static [(Category, &'static str, &'static str)] {
         &[
             (Category::Recent, "document-open-recent-symbolic", "Recent"),
-            (Category::Smileys, "face-smile-symbolic", "Smileys & Emotion"),
+            (Category::Smileys, "emoji-people-symbolic", "Smileys & Emotion"),
             (Category::People, "system-users-symbolic", "People & Body"),
             (Category::Animals, "emoji-nature-symbolic", "Animals & Nature"),
             (Category::Food, "emoji-food-symbolic", "Food & Drink"),
